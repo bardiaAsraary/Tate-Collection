@@ -52,6 +52,9 @@ The analysis uses the **Tate Collection Metadata**, which includes:
      - Network diagrams
      - Circos plots
      - Heatmaps comparing volume of work (node size) vs connectivity (Betweenness Centrality)
+       ![Bipartite Network](img/Bipartite.png)
+       ![Interdisciplinary](img/Interdisciplinary.png)
+       ![StackedBar Graph](img/Stacked_bar.png)
 
 ---
 
