@@ -88,8 +88,3 @@ The analysis uses the **Tate Collection Metadata**, which includes:
 - Visual network representations highlighting **inter-movement connectivity**.
 
 ---
-
-## References
-
-- Sadat Noorbaha, M. “Mapping Interdisciplinary Connectivity in the MoMA Collection”
-- Tate Collection GitHub: [https://github.com/tategallery/collection](https://github.com/tategallery/collection)
